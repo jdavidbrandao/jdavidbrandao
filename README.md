@@ -8,7 +8,7 @@
 
 ##  About me
 
-- 🎓 Studying Computer Science at the Federal University of Ceará (UFC), Quixadá Campus
+- 🎓 Studying Computer Science at the Federal University of Ceará (UFC)
 - 🧑‍🏫 Former Teaching Assistant for Integrated Programming at UFC
 
 ##  Tech Stack
