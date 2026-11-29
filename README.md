@@ -14,7 +14,7 @@
 ##  Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts,html,css,py&theme=dark" alt="Tech Stack" />
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,ts,html,css,py,rust&theme=dark" alt="Tech Stack" />
 </p>
 
 ## Featured Repositories
