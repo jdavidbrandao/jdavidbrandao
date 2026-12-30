@@ -1,0 +1,69 @@
+name: Atualizar imagens do perfil
+
+on:
+  schedule:
+    - cron: "0 3 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  CORES: bg_color=0A0E1A&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9&border_color=FFFFFF
+
+jobs:
+  gerar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: stats
+          options: username=jdavidbrandao&show_icons=true&ring_color=00E5FF&${{ env.CORES }}
+          path: profile/stats.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: top-langs
+          options: username=jdavidbrandao&layout=compact&${{ env.CORES }}
+          path: profile/langs.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=jdavidbrandao&repo=FinTrack&${{ env.CORES }}
+          path: profile/fintrack.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=jdavidbrandao&repo=Classic_Antivirus&${{ env.CORES }}
+          path: profile/antivirus.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - uses: stats-organization/github-readme-stats-action@v2
+        with:
+          card: pin
+          options: username=jdavidbrandao&repo=WordFrequency&${{ env.CORES }}
+          path: profile/wordfrequency.svg
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Baixar icones, streak e texto animado
+        run: |
+          baixar() {
+            curl -fsSL --max-time 30 "$2" -o /tmp/img.svg && mv /tmp/img.svg "profile/$1" || echo "Falhou: $1"
+          }
+          baixar icons.svg "https://skillicons.dev/icons?i=c,cpp,java,js,html,css,py,rust&theme=dark"
+          baixar streak.svg "https://streak-stats.demolab.com/?user=jdavidbrandao&background=0A0E1A&ring=00E5FF&fire=00E5FF&currStreakNum=00E5FF&sideNums=00E5FF&currStreakLabel=00E5FF&sideLabels=00B8FF&dates=9AA4B2&border=FFFFFF"
+          baixar typing.svg "https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E5FF&vCenter=true&width=400&height=40&repeat=false&duration=2000&lines=Now+is+the+time!"
+
+      - name: Salvar no repositorio
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add profile
+          git diff --cached --quiet || (git commit -m "Atualiza imagens do perfil" && git push)
