@@ -2,7 +2,7 @@
 
 <p align="left">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E5FF&vCenter=true&width=400&height=40&repeat=false&duration=2000&lines=Now+is+the+time!" alt="Typing SVG" />
+    <img src="./profile/typing.svg" alt="Typing SVG" />
   </a>
 </p>
 
@@ -14,7 +14,7 @@
 ##  Tech Stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=c,cpp,java,js,html,css,py,rust&theme=dark" alt="Tech Stack" />
+  <img src="./profile/icons.svg" alt="Tech Stack" />
 </p>
 
 ## Featured Repositories
@@ -23,19 +23,19 @@
   <tr>
     <td>
       <a href="https://github.com/jdavidbrandao/FinTrack">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=jdavidbrandao&repo=FinTrack&bg_color=0A0E1A&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9&border_color=FFFFFF" alt="FinTrack" />
+        <img src="./profile/fintrack.svg" alt="FinTrack" />
       </a>
     </td>
     <td>
       <a href="https://github.com/jdavidbrandao/Classic_Antivirus">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=jdavidbrandao&repo=Classic_Antivirus&bg_color=0A0E1A&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9&border_color=FFFFFF" alt="Classic_Antivirus" />
+        <img src="./profile/antivirus.svg" alt="Classic_Antivirus" />
       </a>
     </td>
   </tr>
   <tr>
     <td>
       <a href="https://github.com/jdavidbrandao/WordFrequency">
-        <img src="https://github-readme-stats.vercel.app/api/pin/?username=jdavidbrandao&repo=WordFrequency&bg_color=0A0E1A&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9&border_color=FFFFFF" alt="WordFrequency" />
+        <img src="./profile/wordfrequency.svg" alt="WordFrequency" />
       </a>
     </td>
   </tr>
@@ -44,13 +44,13 @@
 ## GitHub Stats
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jdavidbrandao&layout=compact&bg_color=0A0E1A&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9&ring_color=00E5FF&border_color=FFFFFF" alt="Most Used Languages" />
+  <img height="170" src="./profile/langs.svg" alt="Most Used Languages" />
 </p>
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=jdavidbrandao&show_icons=true&bg_color=0A0E1A&title_color=00E5FF&icon_color=00E5FF&text_color=C9D1D9&ring_color=00E5FF&border_color=FFFFFF" alt="GitHub Stats" />
+  <img height="170" src="./profile/stats.svg" alt="GitHub Stats" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com/?user=jdavidbrandao&background=0A0E1A&ring=00E5FF&fire=00E5FF&currStreakNum=00E5FF&sideNums=00E5FF&currStreakLabel=00E5FF&sideLabels=00B8FF&dates=9AA4B2&border=FFFFFF" alt="GitHub Streak" />
+  <img src="./profile/streak.svg" alt="GitHub Streak" />
 </p>

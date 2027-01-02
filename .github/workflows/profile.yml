@@ -1,4 +1,4 @@
-name: Atualizar imagens do perfil
+name: updateProfile
 
 on:
   schedule:
@@ -15,7 +15,7 @@ jobs:
   gerar:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v5
 
       - uses: stats-organization/github-readme-stats-action@v2
         with:
