@@ -52,7 +52,7 @@ jobs:
           path: profile/wordfrequency.svg
           token: ${{ secrets.GITHUB_TOKEN }}
 
-      - name: Baixar icones, streak e texto animado
+      - name: Download icons, streak card and animated text
         run: |
           baixar() {
             curl -fsSL --max-time 30 "$2" -o /tmp/img.svg && mv /tmp/img.svg "profile/$1" || echo "Falhou: $1"
@@ -61,9 +61,9 @@ jobs:
           baixar streak.svg "https://streak-stats.demolab.com/?user=jdavidbrandao&background=0A0E1A&ring=00E5FF&fire=00E5FF&currStreakNum=00E5FF&sideNums=00E5FF&currStreakLabel=00E5FF&sideLabels=00B8FF&dates=9AA4B2&border=FFFFFF"
           baixar typing.svg "https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=00E5FF&vCenter=true&width=400&height=40&repeat=false&duration=2000&lines=Now+is+the+time!"
 
-      - name: Salvar no repositorio
+      - name: Save into repo
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add profile
-          git diff --cached --quiet || (git commit -m "Atualiza imagens do perfil" && git push)
+          git diff --cached --quiet || (git commit -m "update profile pics" && git push)
